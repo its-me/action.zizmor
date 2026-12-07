@@ -1,4 +1,4 @@
-# action.zizmor
+# zizmor GitHub Action
 
 A GitHub Action that runs [zizmor](https://github.com/zizmorcore/zizmor), a
 static analysis tool for finding security issues in GitHub Actions workflows.
